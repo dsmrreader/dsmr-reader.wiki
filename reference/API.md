@@ -1,0 +1,22 @@
+# API
+*Note: This documentation applies to **DSMR-reader v6.x** and higher. Also, as the former version of the docs was hosted elsewhere, this content may still be under development.*
+
+---
+
+The application has an API, allowing you to insert/create readings and retrieve statistics.
+
+
+## Configuration
+You can access the API-documentation by selecting the **Support** menu item in DSMR-reader.
+
+![Support](/static/screenshots/api/support.png)
+
+
+### Enable API
+The API is disabled by default in the application. You may enable it in the **Configuration**.
+
+![API settings](/static/screenshots/api/api-settings.png)
+
+
+## API key
+A random API key is generated for you by default. You can always view or update it in the **Configuration**.
